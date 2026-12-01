@@ -1,4 +1,4 @@
-// Regex tester — validate and test regular expressions
+// Regex tester  -  validate and test regular expressions
 
 export interface RegexResult {
   valid: boolean;

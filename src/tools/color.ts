@@ -1,4 +1,4 @@
-// Color converter — HEX ↔ RGB ↔ HSL
+// Color converter  -  HEX ↔ RGB ↔ HSL
 
 export interface ColorResult {
   hex: string;

@@ -1,6 +1,6 @@
 // UUID v4 and v7 generator
 
-// v7 UUIDs are time-sortable — based on timestamp + random data
+// v7 UUIDs are time-sortable - based on timestamp + random data
 export function generateV7(): string {
   const randomBytes = new Uint8Array(10);
   crypto.getRandomValues(randomBytes);

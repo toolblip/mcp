@@ -1,4 +1,4 @@
-// Directory search — queries the Toolblip API for tools and MCP servers
+// Directory search  -  queries the Toolblip API for tools and MCP servers
 
 export interface DirectoryResult {
   tools?: Array<{
@@ -45,7 +45,7 @@ export async function searchDirectory(query: string, type: 'tools' | 'servers' =
 
     if (type === 'tools' && data.tools) {
       const lines = data.tools.map(t =>
-        `• **${t.name}** — ${t.description} (${t.slug})\n  Category: ${t.category} | Tags: ${t.tags.join(', ')}`
+        `• **${t.name}**  -  ${t.description} (${t.slug})\n  Category: ${t.category} | Tags: ${t.tags.join(', ')}`
       );
       return {
         result: `Found ${data.total ?? data.tools.length} tool(s):\n\n${lines.join('\n\n')}`,
@@ -55,7 +55,7 @@ export async function searchDirectory(query: string, type: 'tools' | 'servers' =
 
     if (type === 'servers' && data.servers) {
       const lines = data.servers.map(s =>
-        `• **${s.name}** — ${s.description} (${s.slug})\n  Category: ${s.category}`
+        `• **${s.name}**  -  ${s.description} (${s.slug})\n  Category: ${s.category}`
       );
       return {
         result: `Found ${data.total ?? data.servers.length} MCP server(s):\n\n${lines.join('\n\n')}`,

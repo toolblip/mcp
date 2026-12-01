@@ -1,4 +1,4 @@
-// JWT decoder — decode and inspect JSON Web Tokens (no verification)
+// JWT decoder  -  decode and inspect JSON Web Tokens (no verification)
 
 export interface JwtResult {
   header?: { alg: string; typ: string; [key: string]: unknown };
